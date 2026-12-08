@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Secrets, SSH keys, and AWS credentials (never commit)
+*.pem
+*.key
+.env
+.env.*
+aws-credentials*
+
+# Dynamically cloned repositories in samples/ (keep bundled hello-node sample)
+samples/*
+!samples/hello-node/
+
+# Local IDE / OS artifacts
+.DS_Store
+Thumbs.db
+~$*.docx

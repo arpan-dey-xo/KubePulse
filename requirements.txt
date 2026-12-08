@@ -1,0 +1,2 @@
+# KubePulse uses only the Python standard library (Python 3.10+ recommended).
+# No external pip packages are required.

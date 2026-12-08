@@ -1,0 +1,7 @@
+{
+    "deployment": "hello-node",
+    "available_replicas": 2,
+    "running_pods": 2,
+    "cpu_cores_used": 0.0,
+    "status": "Healthy"
+}
